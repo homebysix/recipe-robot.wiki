@@ -16,7 +16,7 @@ If you're still using AutoPkg 1.4.1 or earlier, use Recipe Robot 1.2.1. (But ple
 
 ## Adding Python Script to Your PATH
 
-If you prefer using Recipe Robot's command line tool instead of its Mac app, you may find it useful to add the tool into your shell PATH. You can use this Terminal command to do that, after installing the Recipe Robot app:
+If you prefer using Recipe Robot's [command line tool](Python-Script-Usage) instead of its [Mac app](Mac-App-Usage), you may find it useful to add the tool into your shell PATH. You can use this Terminal command to do that, after installing the Recipe Robot app:
 
     [[ -d /usr/local/bin ]] || mkdir -p /usr/local/bin
     ln -s /Applications/Recipe\ Robot.app/Contents/Resources/scripts/recipe-robot /usr/local/bin/recipe-robot

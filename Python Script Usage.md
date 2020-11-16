@@ -1,11 +1,16 @@
 Recipe Robot's Mac app is designed to be easy to use, but it's the command-line Python script that contains the real horsepower. To use it:
 
 1. Install the [latest version](https://github.com/homebysix/recipe-robot/releases/latest) of Recipe Robot in your Applications folder.
+
 2. Open Terminal and create a symlink in your path:
+
     ```
-    ln -s "/Applications/Recipe Robot.app/Contents/Resources/scripts/recipe-robot" /usr/local/bin/recipe-robot
+    [[ -d /usr/local/bin ]] || mkdir -p /usr/local/bin
+    ln -s /Applications/Recipe\ Robot.app/Contents/Resources/scripts/recipe-robot /usr/local/bin/recipe-robot
     ```
+
 3. Now you can run Recipe Robot anytime:
+
     ```
     recipe-robot --verbose <input>
     ```
