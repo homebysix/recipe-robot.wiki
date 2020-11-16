@@ -1,6 +1,3 @@
-# Recipe Robot Wiki
-
-
 ## Table of Contents
 
 - [Home](#overview)

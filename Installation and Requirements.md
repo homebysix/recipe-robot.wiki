@@ -1,5 +1,3 @@
-# Installation and Requirements
-
 ## Requirements
 
 The native Recipe Robot app requires macOS 10.13 or higher, but the Python script should work on previous versions of macOS.

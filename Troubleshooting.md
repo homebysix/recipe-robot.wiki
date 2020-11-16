@@ -1,5 +1,3 @@
-# Troubleshooting
-
 - If at first you don't succeed, try try again! I usually enlist the following steps for creating recipes:
 
     1. Provide the app itself as input to Recipe Robot.

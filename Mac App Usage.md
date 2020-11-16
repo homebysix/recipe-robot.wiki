@@ -1,5 +1,3 @@
-# Mac App Usage
-
 You can [download the latest version of the app here](https://github.com/homebysix/recipe-robot/releases/latest).
 
 1. When you first launch the app, you'll be prompted to select the following:

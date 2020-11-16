@@ -1,5 +1,3 @@
-# Project Scope and Audience
-
 ## Project Scope
 
 Recipe Robot's core mission is to ease the process of creating AutoPkg recipes for "simple" Mac apps. Among other factors, this covers:
