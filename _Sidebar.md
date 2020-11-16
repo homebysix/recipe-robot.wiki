@@ -10,7 +10,7 @@
 
 [[Tips and Tutorials]]
 
-- [Test](tutorials/test.md)
+- [Test](tutorials/test)
 
 [[Troubleshooting]]
 
