@@ -10,6 +10,8 @@
 
 [[Tips and Tutorials]]
 
+- [Test](tutorials/test.md)
+
 [[Troubleshooting]]
 
 [[Feedback]]
