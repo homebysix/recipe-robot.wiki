@@ -68,6 +68,6 @@ If you want access to the latest in-progress features, or if you wish to contrib
 
 1. Finally, create or modify the symlink in your PATH:
 
-    ln -s /Users/yourname/Developer/recipe-robot/scripts/recipe-robot /usr/local/bin/recipe-robot
+        ln -s /Users/yourname/Developer/recipe-robot/scripts/recipe-robot /usr/local/bin/recipe-robot
 
 See the [[Development]] page for more information on contributing to the project.
