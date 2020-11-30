@@ -10,8 +10,6 @@
 
 [[Tips and Tutorials]]
 
-- [[Introducing Recipe Robot]]
-
 - [[Using Recipe Robot with a Download URL]]
 
 - [[Using Recipe Robot with a GitHub URL]]
