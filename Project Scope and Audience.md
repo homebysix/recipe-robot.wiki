@@ -18,8 +18,20 @@ Recipe Robot makes a best effort to create AutoPkg recipes for more complex Mac 
 - Apps requiring special handling to download (e.g. download page that requires a web login)
 - Apps that use non-standard installation methods (e.g. an installation app)
 
-## Recipe sets
+You may still need to make a recipe the old fashioned way, if the Robot comes up empty.
+
+## Complete recipe sets
 
 Additionally, Recipe Robot is designed to build self-contained recipe "sets." It can't, for example, see that there's a download recipe already available for an app and build a munki recipe that uses the download recipe as a parent. It needs to build the whole chain itself.
 
-That, together with my strong desire to avoid duplicate recipes in public repos, is why Recipe Robot doesn't work by default with apps that already have AutoPkg recipes.
+That, together with my strong desire to avoid duplicate recipes in public repos, is why Recipe Robot doesn't generate recipes for an app if any AutoPkg recipes already exist for that app, by default. This is a design choice we made after careful consideration, for two reasons:
+
+1. It's difficult to parse a ParentRecipe and determine exactly which processors will be needed and which file paths we can rely on. Your brain is still the best tool for that.
+
+2. Many AutoPkg recipe authors put a lot of work into creating and maintaining their recipes, and it's important that we respect that by refraining from uploading duplicate recipes to GitHub.
+
+You can override this etiquette, but please only post a duplicate set of recipes to GitHub if they meet these guidelines:
+
+- applicable to a wide audience
+- better than the original in at least one significant way
+- a note in the description clarifies how your recipe differs (see [this example](https://github.com/autopkg/homebysix-recipes/blob/b3e30cf859e983ff1cf6ad6a053917d17434567f/ObjectiveDevelopment/LaunchBar.download.recipe#L10-L13))
