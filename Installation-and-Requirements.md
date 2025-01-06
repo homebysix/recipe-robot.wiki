@@ -2,7 +2,7 @@
 
 The native Recipe Robot app requires macOS 10.13 or higher, but the Python script should work on previous versions of macOS.
 
-You also need [AutoPkg](https://github.com/autopkg/autopkg/releases/latest) 2.0.2 or later installed, which includes the version of Python 3 Recipe Robot depends on.
+You also need [AutoPkg](https://github.com/autopkg/autopkg/releases/latest) 2.6.0 or later installed, which includes the version of Python 3 Recipe Robot depends on.
 
 If you're still using AutoPkg 1.4.1 or earlier, use Recipe Robot 1.2.1. (But please consider upgrading to AutoPkg 2.x and Recipe Robot 2.x.)
 
