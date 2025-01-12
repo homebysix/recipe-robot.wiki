@@ -35,3 +35,9 @@ You can override this etiquette, but please only post a duplicate set of recipes
 - applicable to a wide audience
 - better than the original in at least one significant way
 - a note in the description clarifies how your recipe differs (see [this example](https://github.com/autopkg/homebysix-recipes/blob/b3e30cf859e983ff1cf6ad6a053917d17434567f/ObjectiveDevelopment/LaunchBar.download.recipe#L10-L13))
+
+## Alternatives 
+
+- [AutoPkg's `new-recipe` feature](https://derflounder.wordpress.com/2019/05/29/using-autopkg-1-1s-recipe-template-creation-option/)
+- [RecipeBuilder](https://github.com/mikaellofgren/RecipeBuilder)
+- [jazzace's BBEdit Templates and other AutoPkg Authoring Tips](https://maclabs.jazzace.ca/2023/08/03/autopkg-authoring-environment.html)
